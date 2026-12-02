@@ -2,9 +2,9 @@
   "version": 1,
   "targets": {
     "btc_60000": {
-      "armed": true,
-      "lastState": "above",
-      "lastAlertAtMs": 1795826414221
+      "armed": false,
+      "lastState": "below",
+      "lastAlertAtMs": 1796191610729
     },
     "btc_55000": {
       "armed": true,
