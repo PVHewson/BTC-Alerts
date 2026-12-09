@@ -12,8 +12,8 @@
       "lastAlertAtMs": 1796367185183
     },
     "btc_50000": {
-      "armed": false,
-      "lastState": "below",
+      "armed": true,
+      "lastState": "above",
       "lastAlertAtMs": 1796429387682
     },
     "btc_70000": {
